@@ -1,0 +1,22 @@
+[
+	{
+		"username": "shubham.y@altius.cc",
+		"password": "Pass@1234",
+		"condition": "No"
+	},
+	{
+		"username": "ruchika.b@altius.cc",
+		"condition": "No",
+		"Branch": "DEV" 
+	},
+	{
+		"username": "vibhuti.b@altius.cc",
+		"condition": "No",
+		"Branch": "DEV"
+	},
+	{
+		"username": "mamta.b@altius.cc",
+		"condition": "No",
+		"Branch": "DEV"
+	}
+]

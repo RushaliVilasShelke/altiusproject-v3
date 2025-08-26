@@ -1,0 +1,18 @@
+{
+     "FirstName":"Rupali",
+     "lastName":"Shelke",
+     "address":[
+             {
+             "Street":"Mihan",
+             "city":"Nagpur",
+             "State": "Maharashtra"
+             },
+             {
+             "Street":"Mihan Zone-1",
+             "city":"Chennai",
+             "state":"TN"
+              }
+              
+}
+]
+}
